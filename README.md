@@ -4,7 +4,7 @@
 <tr>
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · vikash6621sr</sub></p>
-<h1>Anthony Fu</h1>
+<h1>Vikash SR</h1>
 <h2>Junior Full Stack Developer</h2>
 <p>Junior Full Stack Developer focused on Java, Spring Boot, React.js, and MySQL, with six months of hands-on experience building REST APIs and responsive web apps.<br />Built CareSlot, a clinic appointment and payment platform with Razorpay integration, along with VoiceScribe and Finance Tracker, including real-time transcription and multi-role workflows for patients, doctors, and admins.<br />Computer Science graduate currently pursuing an MCA.</p>
 <p><strong>● Building and sharing work in public</strong></p>
